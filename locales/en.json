@@ -171,7 +171,7 @@
     "s2Device": "Device and security: device type, app version, session details, notification identifiers and technical logs (including IP addresses), to keep your account secure and synced.",
     "s2Purchases": "Purchases: the status of your subscriptions, which Apple or Google confirm to us. We never see your card details.",
     "s2Analytics": "Usage statistics: how the app's features are used, linked to a random identifier, not to your name or email.",
-    "s2Ads": "Ads and ad measurement (free plan only): with your consent where the law requires it, our advertising partners may use your device's advertising identifier (on iPhone, only if you allow tracking). On iPhone, Meta also receives that the app was installed and opened, that an account was created, and subscription purchases, never your name, email, or training, health, measurement or nutrition data. You can withdraw your consent at any time in the app: Profile → Privacy & legal → Privacy & ads choices.",
+    "s2Ads": "Ads and ad measurement (free plan only): with your consent where the law requires it, our advertising partners may use your device's advertising identifier (on iPhone, only if you allow tracking). Meta also receives that the app was installed and opened, that an account was created, and subscription purchases, never your name, email, or training, health, measurement or nutrition data. You can withdraw your consent at any time in the app: Profile → Privacy & legal → Privacy & ads choices.",
     "s2Web": "Website: basic technical data about your visit.",
     "s2Support": "Support: the messages you send us.",
     "s3Title": "3. Why we use it and on what legal basis",
